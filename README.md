@@ -13,7 +13,7 @@ Aplikasi desktop manajemen rawat inap rumah sakit berbasis Java Swing dengan kon
 | Tool | Versi |
 |------|-------|
 | Java JDK | 17 |
-| NetBeans IDE | - |
+| NetBeans IDE | 29 |
 | MySQL Connector/J | 9.6.0 |
 | XAMPP (MySQL) | - |
 
